@@ -1,0 +1,1154 @@
+/* 登录 */
+
+
+#app .side .el-menu-item.sactive {
+	background-color: #27292f !important;
+}
+
+.el-table th {
+	background-color: #f5e4e5 !important;
+
+}
+
+.el-button--primary.is-plain:focus,
+.el-button--primary.is-plain:hover {
+	background-color: #d22d25 !important;
+}
+
+/*顶部头像*/
+.el-dropdown {
+	top: 17% !important;
+}
+
+/*  顶部栏内 右边头像样式 */
+
+#app header .action_right .el-dropdown .el-avatar {
+	/* 圆角边框 */
+	border-radius: 64% !important;
+	/* margin-top: 30px !important; */
+	color: #000;
+
+}
+
+/* 首页*/
+/* .iframe_box{
+	position:static !important;
+	margin-bottom: 2% !important;
+}*/
+.container-fluid {
+	background-color: #eff4f9;
+}
+
+.el-date-editor--datetimerange.el-input,
+.el-date-editor--datetimerange.el-input__inner {
+	width: 50% !important;
+}
+
+.iframe_box_change {
+	padding-top: 2% !important;
+}
+
+.iframe_box {}
+
+
+/*底部*/
+
+
+#outerdiv {
+	width: 100% !important;
+	margin: 0 0 !important;
+	margin-top: 10px !important;
+	/* left: 14%; */
+}
+
+#inneriframe {
+	left: -1% !important;
+	width: 100%;
+}
+
+/* 登录 */
+.sign_in {
+	/* 界定盒子大小即为边框大小 */
+	box-sizing: border-box;
+	/* 高度为可视化 */
+	height: 100vh;
+	/* 内边框 */
+	padding: .5rem;
+	/* 宽度 */
+	width: 100% !important;
+	/* 背景图片 */
+	background: url(../img/bg.jpg) no-repeat !important;
+	/* 背景图大小 */
+	background-size: 100% 100% !important;
+	/* */
+
+	position: relative;
+
+}
+.sign_in .el-input__inner{
+	width: 125%;
+}
+.sign_in .geetest_box_content .el-input__inner{
+	width: 100%;
+}
+.sign_in .form .geetest_box_content .el-input{
+	width: 36%;
+}
+.login_conter::before {
+	/* 界定盒子大小即为边框大小 */
+	box-sizing: border-box;
+	/* 高度为可视化 */
+	height: 100vh;
+	/* 内边框 */
+	padding: .5rem;
+	/* 宽度 */
+	width: 100% !important;
+	/* 背景图片 */
+	background: url(../img/bg.jpg) no-repeat !important;
+	/* 背景图大小 */
+	background-size: 100% 100% !important;
+	/* */
+	filter: blur(3px);
+
+	position: absolute;
+}
+
+.login_conter .form::before {
+	content: '';
+	background: url(../img/bg.jpg) no-repeat !important;
+	background-size: 100% 100% !important;
+	height: 600px;
+	width: 350px;
+	position: absolute;
+	top: 0;
+	left: -53%;
+	border-radius: 10px 0 0 10px;
+}
+
+#app .login_conter .form {
+	padding-top: 80px !important;
+	padding: 40px 10px 20px !important;
+}
+
+#app .login_conter .form {
+	/* 圆角边框 */
+	border-radius: 0 10px 10px 0 !important;
+	/* 边框 */
+	border: none;
+
+	/* margin: 150px auto auto 50% !important; */
+	margin-left: calc(50vw - 175px);
+	/* 宽度 */
+	width: 650px !important;
+	/* 高度 */
+	/* height: 400px !important; */
+	max-width: 650px !important;
+	min-height: 600px !important;
+	/* padding: 30px 0px 0px 0px !important; */
+	position: relative;
+	overflow: visible !important;
+	background-color: #f9f9f9;
+}
+#app .login_conter .form .el-input,#app .forgot_wrap .form .el-input,#app .register_wrap .form .el-input{
+	width: 100%;
+}
+.sign_in .form {
+	background-color: #fff;
+	width: 700px !important;
+	/* 高度 */
+	/* height: 400px !important; */
+	max-width: 700px !important;
+}
+
+/* 登录页  登录框 注册框 忘记密码框 顶部标题*/
+
+.sign_in .form h1 {
+	/*文字摆放位置*/
+	text-align: center !important;
+	/* 文字大小 */
+	font-size: 24px !important;
+	font-weight: 600 !important;
+	/* 字体倾斜 */
+	/* font-style:oblique; */
+	/* 下划线 */
+	/* text-decoration:underline; */
+	/* 下划线颜色 */
+	/* text-decoration-color: #00a4ff; */
+	/* 文字颜色 */
+	color: #ffffff;
+	/* 外边距 */
+	margin: 20px 0px;
+	position: absolute;
+    left: -47%;
+	width: 300px;
+	text-align: left !important;
+}
+.sign_in .form h1::before{
+	content: "Welcome";
+	display: block;
+	font-weight: normal;
+	margin-bottom: 10px;
+}
+
+#app .sign_in .form .el-form-item,
+.geetest_box {
+	display: flex;
+	flex-direction: column;
+	/* margin-left: 50px; */
+	width: 73% !important;
+	margin: 10px auto;
+}
+
+
+/* 登录页  登录框 注册框 忘记密码框 input框左侧label字体样式*/
+
+.sign_in .form label,
+.sign_in .geetest_box_title {
+	/*文字摆放位置*/
+	text-align: left !important;
+	/* 文字大小 */
+	font-size: 17px !important;
+	/* font-weight: 600; */
+	/* 字体倾斜 */
+	/* font-style:oblique; */
+	/* 下划线 */
+	/* text-decoration:underline; */
+	/* 下划线颜色 */
+	/* text-decoration-color: #00a4ff; */
+	/* 文字颜色 */
+	color: #2e2f33;
+	width: 100px !important;
+	margin-bottom: 5px;
+}
+
+.sign_in .geetest_box_title {
+	text-align: center;
+}
+
+.sign_in .geetest_box_title::after {
+	content: '：';
+}
+
+.sign_in .geetest_box .test-v {
+	display: flex;
+}
+
+.sign_in .form label::before,
+.sign_in .geetest_box_title::before {
+	display: none;
+}
+
+/* 登录页  登录框 注册框 忘记密码框 input框样式*/
+
+.sign_in .form input {
+	/* 圆角边框 */
+	border-radius: 10px !important;
+	/*  border: 1px solid #ff5722 ; */
+	/* 边框阴影 */
+	/* box-shadow: 0px 0px 20px 10px #ccc; */
+	/* 外边距 */
+	/* margin: 10px 10px 10px 10px; */
+	/* 内边距 */
+	/* padding: 10px 10px 10px 10px; */
+	/* 内部字体颜色 */
+	/* color: #edf798; */
+	/* 盒子透明度 */
+	/* opacity: 0.8; */
+	/* 背景颜色 */
+	background-color: #ffffff !important;
+	/* 宽度 */
+	/* width: 100px; */
+	/* 高度 */
+	height: 46px;
+	/*文字摆放位置*/
+	/* text-align: center !important; */
+	border: 1px solid #c7c7c7;
+}
+
+/* 登录页按钮 */
+.login_conter .btns {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	height: 100px;
+	position: relative;
+}
+
+.sign_in .lg_login {
+    width: 47% !important;
+    margin: 10px auto;
+    position: absolute;
+    left: 14%;
+	bottom: 150px;
+	height: 46px;
+	top: 0;
+}
+
+
+/* 登录 按钮 */
+.sign_in .lg_login {
+	/* 按钮内字体颜色 */
+	color: #fff !important;
+	/* 字体大小 */
+	font-size: 16px !important;
+	/* 字体加粗 */
+	font-weight: 400 !important;
+	/* 圆角 */
+	border-radius: 10px !important;
+	/* 背景图 */
+	background-image: none !important;
+	/* 背景图大小 */
+	background-size: 100% 100% !important;
+	/* 边框 */
+	border: 0px solid #DCDFE6 !important;
+	/* 背景颜色 */
+	background-color: #d12d26 !important;
+	/* margin-left: 25px; */
+
+	border-radius: 30px !important;
+}
+
+/* 登录页  登录框内忘记密码字体样式*/
+
+/* 注册按钮*/
+.sign_in .lg_register {
+	border: none;
+	color: #00a4ff;
+	font-size: 14px;
+	/* padding-bottom: 1px; */
+	/* 	margin-left: -80px !important; */
+	margin-top: -10px !important;
+	/* padding: 0px !important;
+	width: auto !important ; */
+	position: absolute;
+    bottom: 0;
+	background: #f9f9f9;
+}
+
+.sign_in .lg_register::before {
+	content: '没有账号？现在';
+	color: #848789;
+	font-size: 14px;
+
+
+}
+
+/* 忘记密码 */
+.sign_in .lg_forgot {
+	border: none;
+	color: #848789;
+	font-size: 14px;
+	/* padding-bottom: 1px; */
+	/* 	margin-right: -100px !important; */
+	margin-top: -10px !important;
+    position: absolute;
+    width: 21% !important;
+    left: 62%;
+    border: 1px solid #c8c8c8;
+    border-radius: 30px;
+	top: 20px;
+	height: 46px;
+}
+
+.sign_in .rs_register,
+.sign_in .fg_submit {
+	background-color: #d32d27  !important;
+	border: none !important;
+}
+
+/* 需要在login.vue文件夹下的 ‘忘记密码’位置加上 class="forgetthepassword" 类名 方可生效 */
+.register_wrap .float-right,
+.forgot_wrap .float-right {
+	float: none;
+	position: relative;
+	left: 35%;
+}
+#app .register_wrap .form .el-form-item,#app .forgot_wrap .form .el-form-item{
+	margin: 0 !important;
+	margin-bottom: 22px !important;
+	width: 80% !important;
+}
+#app .forgot_wrap .el-input-group__append{
+	background: none;
+	display: block;
+	position: absolute;
+	top: 14px;
+	right: -7px;
+}
+#app .forgot_wrap .el-input-group__append button{
+	border-radius: 7px;
+}
+
+/* //////////////////// */
+.sign_in .countermand {
+	color: #f06868 !important;
+	/* 字体大小 */
+	font-size: 18px !important;
+	/* 字体加粗 */
+	font-weight: 400 !important;
+	/* 圆角 */
+	/*    border-radius: 10px !important; */
+
+	/* border: 1px solid #DCDFE6 !important; */
+	/* 背景颜色 */
+	background-color: #eeeeee !important;
+
+}
+
+.sign_in .btns:last-child {
+	color: #16c215;
+}
+
+/* 登录页忘记密码 */
+.el-breadcrumb .el-breadcrumb__inner span {
+	color: #16c215 !important;
+}
+
+.forgot_wrap .btns:last-child {
+	/* 文字大小 */
+	font-size: 16px !important;
+	/* 字体加粗 */
+	font-weight: 400 !important;
+	/* 下划线 */
+
+	/* 文字颜色 */
+	color: #222;
+	/* background-color: #C7B198; */
+	height: 38px;
+	width: 160px;
+	margin-left: 56px;
+	line-height: 38px;
+	margin-top: 2px;
+	border-radius: 10px;
+}
+
+/* 忘记密码页发送验证码按钮 */
+
+.el-input-group__append,
+.el-input-group__prepend {
+	/* 背景颜色 */
+	/* background-color: #80d6ff !important; */
+	/* 边框 */
+	border: 0px solid #DCDFE6 !important;
+}
+
+/* 导航栏 */
+.el-menu-vertical-demo {
+	overflow: auto;
+}
+
+.timess {
+	display: none;
+}
+
+.action_left {
+	background-color: #baf9e6;
+	height: 80px;
+	line-height: 80px !important;
+	display: none !important;
+}
+
+.action_center {
+	/* background-color: #baf9e6; */
+	font-size: 20px;
+	/* font-family: "DM Sans",sans-serif; */
+	font-style: normal;
+	font-weight: 600;
+	/* font-size: 18px; */
+	color: #1C1D1D;
+	/* line-height: 80px !important; */
+	position: fixed;
+	width: auto !important;
+	padding-left: 10px;
+	line-height: 60px !important;
+}
+
+.action_left .btn_menu .el-icon-menu {
+	color: #a993dc;
+	display: none;
+}
+
+.action_right {
+	/* background-color: #baf9e6; */
+	line-height: 60px;
+	height: 60px !important;
+	width: 11% !important;
+}
+
+.bg {
+	background-color: #fff !important;
+}
+
+/* 左侧导航栏 */
+/* --------------------------------------------------------------- */
+main article {
+	/*  transform: translateY(100px); */
+}
+
+#app .page .side {
+	background-color: #2e3036 !important;
+	/* border-right: 2px solid #16c215; */
+	/*   width: 100%; */
+	/* position: absolute; */
+	/* display: flex; */
+	/* margin-top: 50px; */
+	/*   flex-direction: row; */
+	flex-wrap: nowrap;
+	z-index: 999;
+	/*   height: 80px; */
+	overflow-y: visible;
+	/* border-bottom: 1px solid #fcca16; */
+}
+
+#app .page .side .el-submenu {
+
+	width: auto;
+	/* padding: 5px; */
+
+}
+
+.el-submenu__title {
+	/* padding: 5px !important; */
+	font-size: 15px;
+	height: 60px !important;
+	line-height: 60px !important;
+	background-color: #2e3036 !important;
+	text-align: center;
+}
+
+#app .page .side .el-submenu i {
+	display: none;
+}
+
+/* 右侧内容区 */
+/* 导航栏子类外框背景色 */
+.is-opened .el-submenu__title {
+	width: auto;
+	font-size: 15px;
+	text-align: center;
+	background-color: #27292f !important;
+}
+
+#app .page .side .el-submenu .el-menu {
+	background-color: #fff !important;
+	z-index: 9999999999;
+}
+
+/* 导航栏首页盒子 */
+
+#app .page .side .el-menu-item {
+	border-radius: 0px !important;
+	background-color: #2e3036 !important;
+	color: #7c7e84 !important;
+	border-bottom: 1px solid #606266;
+	text-align: center;
+}
+
+/* 
+#app .page article{
+    background-color: #ffffff;
+} */
+
+#app .page article .table_wrap {
+	background-color: #fff !important;
+}
+
+/* 左侧导航栏 选中后的样式 样式  */
+
+#app .page .side .li {
+	/* 背景颜色 */
+	background-color: #d32d27 !important;
+}
+
+/* 左侧导航栏 选中后文字及图标样式 样式  */
+
+#app .page .side .el-icon-s-home {}
+
+/* 左侧导航栏颜色 */
+
+
+
+
+
+
+/* 左侧导航栏选中文字样式 */
+
+
+
+#app .side .el-menu-item.active,
+#app .side .el-menu-item.is-active {
+	display: block;
+	background-color: #27292f !important;
+	color:  #d32d27 !important;
+	font-size: 1rem;
+}
+
+#app .side .el-menu-item.sactive {
+	border-radius: 0px !important;
+	background-color: #2e3035 !important;
+	color: #7c7e84 !important;
+	border-bottom: 1px solid #606266;
+}
+
+.side>.el-menu-item:nth-child(1) {
+	height: 60px;
+	margin-top: 5px;
+}
+
+/* 左侧导航栏 首页图标 样式  */
+#app .page .side .el-icon-s-home {
+
+	color: #f0ece2 !important;
+	/* display: none; */
+}
+
+
+/* 左侧导航栏 未选中时图标样式  样式  */
+#app .page .side i {
+
+	color: #f1e2aa;
+	/* display: none; */
+}
+
+/* 左侧导航栏缩进 菜单外盒子 */
+.el-menu--vertical {
+	/* 背景颜色 */
+	background-color: #fff !important;
+}
+
+/* 左侧导航栏缩进 菜单内盒子 */
+.el-menu--vertical .el-menu {
+	background-color: #fff !important;
+
+
+}
+
+/* 左侧导航栏缩进 菜单单条盒子 */
+.el-menu--vertical .el-menu-item {
+	/* 背景颜色 */
+	background-color: #fff !important;
+	/* 下边框 */
+	/*   border-bottom: 3px solid #f06868; */
+	/* 圆角 */
+	/* border-radius: 1.25rem; */
+	/* 下外边距 */
+	color: #333333 !important;
+	border-radius: 10px !important;
+	/* 下外边距 */
+	margin: 5px;
+	border: 1px dashed #a993dc !important;
+	/* 边框 */
+}
+
+/* 鼠标点击以后样式 */
+.el-menu--vertical .el-menu-item:hover {
+	background-color: #a993dc !important;
+	color: #FFFFFF !important;
+	font-size: 1.25rem;
+}
+
+.item-ltb {
+	/* display: none; */
+}
+
+/*  顶部栏 样式 */
+
+#app header {
+	/* 背景颜色 */
+	background-color: #fcfffe !important;
+	/* 盒子透明度 */
+	/*    border: 1px solid #222 */
+}
+
+
+.warp {
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 头像下选项框 */
+
+.el-dropdown-menu__item--divided {
+	/* border: 1px solid #000 !important; */
+	background-color: none !important;
+	color: #999;
+}
+.el-dropdown-menu__item:focus, .el-dropdown-menu__item:not(.is-disabled):hover{
+	background-color: #ffcac7 !important;
+}
+.el-dropdown-menu__item {
+	color: #222 !important;
+	z-index: 999;
+}
+
+/* 个人信息和忘记密码
+ */
+#user_info,
+#user_password {
+	width: 60%;
+	margin: 10px auto;
+}
+
+#user_info .el-form .row_e,
+#user_password .el-form .row_e {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#user_password .el-form .row_e .el_form_item_warp{
+
+	width: 50%;
+}
+#user_info .el-form .row_e .el-col-lg-8{
+	width: 59.33333%;
+}
+
+.text-center {
+	margin-bottom: 10px;
+}
+
+#user_password .el_form_btn {
+	width: 100px;
+	margin-left: 2px;
+}
+
+#user_password .el-button--primary {
+	background-color: #d32d27 !important;
+	border: none;
+}
+
+#user_password .el-button--default {
+	background-color: #d32d27 !important;
+	border: none;
+}
+
+/*----------------------------------------------------------------------  */
+.el-form--label-right {
+	background-color: #fff;
+	margin-bottom: 10px;
+}
+
+/* 列表页  查询字段名称 文字样式*/
+.el-form-item__label {
+	/* 颜色 */
+	/* color: #303841 !important; */
+	/* 字体大小 */
+	font-size: 16px !important;
+	width: 120px !important;
+	text-align: center !important;
+	padding-right: 5px !important;
+	display: -webkit-box;
+}
+
+.el-form-item__label::after {
+	content: '：';
+}
+
+.form.el-form.form.p_4.el-form--label-right {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	position: relative;
+	/* margin-bottom: 150px; */
+	border: 1px solid #d6d4d4;
+	background-color: #f3f3f3;
+}
+
+.el-form-item__content {
+	display: flex;
+	flex-direction: row;
+	margin-left: 0 !important;
+}
+
+.el_form_btn_warp {
+	position: relative;
+	left: 45%;
+
+}
+
+.el_form_btn_warp .el-form-item__content {
+	margin-left: 0px !important;
+}
+
+.search_btn_wrap_1 {
+	/* position: absolute;
+	   top: 80px; */
+}
+
+#app .el-col-8 {
+	width: 50%;
+	/* width: 80%;
+  	margin: 10px auto;
+  	float: none; */
+}
+
+#root_index .container-fluid .card {
+
+	border-radius: 3px !important;
+	background-color: #fff !important;
+
+
+}
+
+.el-main .el-image {
+	width: 100%;
+	height: 100%;
+}
+
+.el-avatar.el-avatar--circle img {
+	width: 100%;
+	height: 100%;
+}
+
+.table_wrap .btns .el-button {
+	display: inline-block;
+	border-radius: 0px;
+	background-color: #bbb6b4;
+	border: none;
+	color: #ffff;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 400;
+	padding: 10px;
+	width: 100px;
+	transition: all 0.5s;
+	cursor: pointer;
+	margin: 5px;
+	vertical-align: middle;
+	margin-right: 5px !important;
+}
+
+.table_wrap .btns .el-button span {
+	cursor: pointer;
+	display: inline-block;
+	position: relative;
+	transition: 0.5s;
+}
+
+.table_wrap .btns .el-button span::after {
+	content: "✈";
+	position: absolute;
+	opacity: 0;
+	top: 0;
+	right: -20px;
+	transition: 0.5s;
+}
+
+.table_wrap .btns .el-button:hover span {
+	padding-right: 30px;
+}
+
+.table_wrap .btns .el-button:hover span::after {
+	opacity: 1;
+	right: 0;
+}
+
+.table_wrap .btns .el-button--success {
+	width: 200px;
+}
+
+#app .table_wrap .search_btn_find,
+#app .table_wrap .search_btn_find:hover {
+	background-color: #d32d27 !important;
+	color: #ffff;
+	border: none;
+}
+
+.table_wrap .search_btn_reset,
+.table_wrap .search_btn_reset:hover {
+	background-color: #d32d27 !important;
+	color: #ffff;
+	border: none;
+}
+
+#app .table_wrap .search_btn_add,
+#app .table_wrap .search_btn_add:hover {
+	background-color: #d32d27 !important;
+	color: #ffff;
+	border: none;
+}
+
+.table_wrap .search_btn_del,
+.table_wrap .search_btn_del:hover,
+.el-button--danger {
+	background-color: #d32d27 !important;
+	color: #ffff;
+	border: none;
+}
+
+.el-upload--text .el-button,
+.el-upload--text .el-button:hover {
+	background-color: #d32d27 !important;
+	color: #ffff !important;
+	border: none;
+}
+
+.is-plain.el-button--success {
+	background-color: #d32d27 !important;
+	color: #ffff !important;
+	border: none;
+}
+
+.el-button.el-button--small.is-plain {
+	background-color: #d32d27;
+	color: #ffff;
+	border: none;
+}
+
+.el-button.is-plain.el-button--primary {
+	margin-left: 2px;
+	background-color: #d32d27;
+	color: #ffff;
+	border: none;
+}
+
+.el-form-item--feedback .el-button--primary,
+.el-form-item__content .el-button--primary {
+	background-color: #d32d27 !important;
+	color: #ffff !important;
+	border: none;
+
+
+}
+
+.el-form-item--feedback .el-button--default,
+.el-form-item__content .el-button--default {
+	background-color: #d32d27 !important;
+	color: #ffff !important;
+	border: none;
+	margin-right: 5px !important;
+}
+
+
+.search_btn_wrap_1 {
+	width: 100% !important;
+}
+
+.geetest_box .el-input {
+	margin-left: 0px !important;
+}
+
+.search_btn_wrap_1,
+.search_btn_1 {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.search_btn_1 {
+	width: 100% !important;
+}
+
+.search_btn_reset,
+.search_btn_print,
+.search_btn_derive {
+	margin-right: 5px !important;
+}
+
+.el-button--success {
+	margin-left: 10px !important;
+	margin-right: 10px !important;
+}
+
+.el_form_editor_warp {
+	padding-bottom: 50px !important;
+	margin-top: 50px !important;
+	margin-bottom: 50px !important;
+	overflow: visible !important;
+}
+
+.cell .e-button {
+
+	background-color: #c23d32 !important;
+	color: #fff !important;
+	margin: 1px auto !important;
+	padding: 9px 15px;
+}
+
+.cell {
+
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+}
+
+.el-table__header th {
+	text-align: center !important;
+}
+
+.edit_wrap {
+	width: 80%;
+	border: 1px solid #eee;
+	background-color: #f5e3e5 !important;
+}
+
+.edit_wrap .el-upload-dragger {
+	width: auto !important;
+	overflow: visible !important;
+}
+
+.edit_wrap .el_form_btn_warp {
+	width: 57% !important;
+}
+
+.edit_wrap .el_form_btn_warp .el_form_btn {
+	width: 80px;
+	margin-left: 5px;
+}
+
+.edit_wrap .el_form_btn_warp .el_form_btn button {
+	width: 80px;
+}
+
+.goods_type .el_form_btn_warp .el-form-item__content {
+	width: 150px;
+}
+
+.cell .view_a {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+}
+
+.cell .view_a .e-button,
+.cell .view_a .el-button {
+	text-align: center;
+}
+
+.face-login {
+	position: absolute;
+	left: 50%;
+    top: 5%;
+	transform: translateX(-50%);
+}
+.face-camera{
+	width: 21%;
+    height: 180px;
+    border: 1px solid;
+    background: #fff;
+}
+.face-camera button {
+	top:10px;
+}
+.hide-avatar {
+	display: block !important;
+	width: 40px;
+	height: 40px;
+	margin-bottom: 8%;
+	margin-top: 10%;
+	margin-left: 15%;
+	z-index: 999;
+	position: relative;
+}
+
+.hide-avatar img {
+	width: 100%;
+	height: 100% !important;
+	border-radius: 100% !important;
+	/* border: 2px solid #356b38; */
+}
+.hide-username{
+	display: block !important;
+	position: absolute;
+	top: 25px;
+	left: 105px;
+}
+.hide-username::before{
+	content: "用户名";
+	font-size: 0.625rem;
+	display: block;
+}
+.breadcrumb_box {
+	display: none !important;
+}
+
+.el-dropdown {
+	color: #333 !important;
+}
+
+.table_wrap .search_btn_1 {
+	display: flex;
+	flex-direction: row;
+	justify-content: flex-start;
+}
+
+.el-main.edit_wrap {
+	overflow: hidden !important;
+}
+
+.row_ce .el-col-lg-6,
+.row_ce .el-col-lg-8,
+.row_e .el-col-lg-6,
+.row_ce .el-col-lg-12{
+	width: 48% !important;
+	margin-right: 2%;
+}
+
+.face-img {
+	margin-top: 20%;
+}
+.side::before{
+	width: 100%;
+	height: 80px;
+	background: #d22d25;
+	position: absolute;
+	top: 0;
+}
+.side::after{
+	width: 100%;
+	height: 10px;
+	background: #d22d25;
+	position: fixed;
+	bottom: 0;
+}
+.log_box{
+	height: auto !important;
+	max-height: 160px;
+	background-color: #f4f4f4b0 !important;
+	padding: 10px;
+}
+.log_box .log_bntx{
+	float: right;
+}
+.log_box .log_conter{
+	background: none;
+}
+.log_box .log_conter span{
+	background: #ffffff8a;
+	box-shadow: none;
+	font-weight: normal;
+	color: #666;
+	height: 24px;
+	padding: 10px 0;
+	text-align: left;
+	border-radius: 1;
+	padding: 3px;
+}
+.log_box .log_conter span:first-child{
+	margin-top: 20px;
+}
+.answer_edit_wrap .title_margin{
+	margin-left: 0 !important;
+	line-height: 50px;
+}
+.el-radio-group{
+	margin-top: 12px;
+}
+.ql-toolbar.ql-snow + .ql-container.ql-snow{
+	height: 465px !important;
+	overflow-y: scroll;
+}
+.table_wrap .el-button{
+	background: #c23d32 !important;
+}
+.edit_wrap .el-form-item{
+	width: 95%;
+}
+.el-date-editor .el-range-separator{
+	width: 10% !important;
+}
